@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>译世界2 · 卡牌图鉴</title><style>
+:root{--bg:#070b14;--txt:#e8f1ff;--muted:#8fa3bd;--line:rgba(120,200,255,.16)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 800px at 15% -10%,#12233d,#070b14 60%,#04060b);color:var(--txt);
+ font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;padding:24px 28px 60px}
+a{color:#4fe3ff}
+h1{font-size:24px;margin:0 0 6px;letter-spacing:1px}
+.lead{color:var(--muted);font-size:13px;line-height:1.7;max-width:900px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+.chip{font-size:12px;padding:5px 11px;border-radius:20px;border:1px solid var(--line);text-decoration:none;
+ color:var(--txt);background:rgba(10,20,34,.8)}
+.chip:hover{border-color:var(--c);box-shadow:0 0 0 1px var(--c)}
+.proto-sec{margin:34px 0 44px}
+.sec-head{display:flex;align-items:center;gap:12px;border-left:4px solid var(--c);padding-left:12px;margin-bottom:14px}
+.sec-head .ic{font-size:26px}
+.sec-head h2{margin:0;font-size:19px}
+.sec-head h2 small{font-size:11px;color:var(--muted);letter-spacing:1px;margin-left:6px}
+.tag-line{margin:3px 0 0;font-size:12px;color:var(--muted)}
+.en{color:#6f87a3;font-size:11px;font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:12px}
+.cx-card{background:linear-gradient(165deg,color-mix(in srgb,var(--c) 42%,#0a1120),#0a1120 78%);
+ border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 12px;min-height:150px;
+ box-shadow:0 8px 22px rgba(0,0,0,.45)}
+.cx-card header{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.cx-card .val{font-size:22px;font-weight:900;line-height:1}
+.cx-card .nm{font-size:13px;font-weight:700}
+.cx-card .ic{margin-left:auto;font-size:16px;opacity:.5}
+.box{border-top:1px dashed rgba(255,255,255,.16);padding-top:5px;margin-top:5px}
+.box b{font-size:10px;color:#bcd4ea;letter-spacing:1px;font-weight:600}
+.box p{margin:3px 0 0;font-size:12px;line-height:1.55}
+.box .en{font-size:10px;margin-top:2px}
+.tag{display:inline-block;margin-top:7px;font-size:10px;padding:2px 8px;border-radius:20px;background:rgba(255,255,255,.09)}
+footer{margin-top:40px;color:var(--muted);font-size:11px;line-height:1.8;border-top:1px solid var(--line);padding-top:14px}
+.back-link{display:inline-block;margin-bottom:12px;font-size:13px;color:#4fe3ff;text-decoration:none;border:1px solid var(--line);padding:6px 12px;border-radius:8px;background:rgba(12,22,38,.8)}
+.back-link:hover{border-color:#4fe3ff}
+</style></head><body>
+<a id="backBtn" class="back-link" href="/">← 返回对局</a>
+<h1>译世界2 · 卡牌图鉴 <span style="font-size:13px;color:#8fa3bd">COMPILE: MAIN 2 · 12 协议 × 6 指令牌 = 72 张</span></h1>
+<p class="lead">每张指令牌有：左上角<b>点数</b>（阈值）、上方<b>持续/触发</b>文本、中间<b>打出/翻开</b>即时文本、下方<b>辅助</b>文本。正面打出时必须匹配协议所在链路；
+面朝下打出时视为点数 2、无任何文本。翻译整理自官方规则书与社区卡牌数据库。</p>
+<div class="nav"><a class="chip" href="#Chaos" style="--c:#8b5cf6">🌀 混沌</a><a class="chip" href="#Clarity" style="--c:#22a7f0">👁 明晰</a><a class="chip" href="#Corruption" style="--c:#7ea832">🦠 腐化</a><a class="chip" href="#Courage" style="--c:#f08c1e">🛡 勇气</a><a class="chip" href="#Fear" style="--c:#5b6b7c">🕷 恐惧</a><a class="chip" href="#Ice" style="--c:#4fb9cc">❄ 坚冰</a><a class="chip" href="#Luck" style="--c:#d9a300">🎲 幸运</a><a class="chip" href="#Mirror" style="--c:#8792a8">🪞 镜像</a><a class="chip" href="#Peace" style="--c:#4f9e6a">🕊 和平</a><a class="chip" href="#Smoke" style="--c:#6b7280">💨 烟雾</a><a class="chip" href="#Time" style="--c:#d94f8a">⏳ 时间</a><a class="chip" href="#War" style="--c:#c9302c">⚔ 战争</a></div>
+<section id="Chaos" class="proto-sec">
+    <div class="sec-head" style="--c:#8b5cf6">
+      <span class="ic">🌀</span>
+      <div><h2>混沌 <small>Chaos</small></h2><p class="tag-line">「不可预测，小心。」 <span class="en">Unpredictable, beware.</span></p></div>
+    </div>
+    <div class="grid">
+    <article class="cx-card" style="--c:#8b5cf6">
+      <header><span class="val">0</span><span class="nm">混沌</span><span class="ic">🌀</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>每条链路各翻面 1 张被遮盖的牌。</p><p class="en">In each line, flip 1 covered card.</p></div>
+      <div class="box bot"><b>辅助</b><p>起始：抽对手牌库顶 1 张牌；对手抽你牌库顶 1 张牌。</p><p class="en">Start: Draw the top card of your opponent’s deck. Your opponent draws the top card of your deck.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#8b5cf6">
+      <header><span class="val">1</span><span class="nm">混沌</span><span class="ic">🌀</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>重排你的协议牌。重排对手的协议牌。</p><p class="en">Rearrange your protocols. Rearrange your opponent’s protocols.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#8b5cf6">
+      <header><span class="val">2</span><span class="nm">混沌</span><span class="ic">🌀</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>移动你 1 张被遮盖的牌。</p><p class="en">Shift 1 of your covered cards.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#8b5cf6">
+      <header><span class="val">3</span><span class="nm">混沌</span><span class="ic">🌀</span></header>
+      
+      
+      <div class="box bot"><b>辅助</b><p>此牌可以不匹配协议直接打出。</p><p class="en">This card may be played without matching protocols.</p></div>
+      <div class="tag"> 可打任意链路</div>
+    </article>
+    <article class="cx-card" style="--c:#8b5cf6">
+      <header><span class="val">4</span><span class="nm">混沌</span><span class="ic">🌀</span></header>
+      
+      
+      <div class="box bot"><b>辅助</b><p>结束：弃掉你的手牌，然后抽等量的牌。</p><p class="en">End: Discard your hand. Draw that many cards.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#8b5cf6">
+      <header><span class="val">5</span><span class="nm">混沌</span><span class="ic">🌀</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你弃 1 张牌。</p><p class="en">You discard 1 card.</p></div>
+      
+      
+    </article></div>
+  </section><section id="Clarity" class="proto-sec">
+    <div class="sec-head" style="--c:#22a7f0">
+      <span class="ic">👁</span>
+      <div><h2>明晰 <small>Clarity</small></h2><p class="tag-line">「我看得清自己的路。」 <span class="en">I can see my path clearly.</span></p></div>
+    </div>
+    <div class="grid">
+    <article class="cx-card" style="--c:#22a7f0">
+      <header><span class="val">0</span><span class="nm">明晰</span><span class="ic">👁</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>此链路你的总点数，每有 1 张手牌 +1。</p><p class="en">Your total value in this line is increased by 1 for each card in your hand.</p></div>
+      
+      
+      <div class="tag">持续效果</div>
+    </article>
+    <article class="cx-card" style="--c:#22a7f0">
+      <header><span class="val">1</span><span class="nm">明晰</span><span class="ic">👁</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>起始：展示你牌库顶的牌。你可以弃掉你牌库顶的牌。</p><p class="en">Start: Reveal the top card of your deck. You may discard the top card of your deck.</p></div>
+      <div class="box mid"><b>打出 / 翻开</b><p>对手展示其手牌。</p><p class="en">Your opponent reveals their hand.</p></div>
+      <div class="box bot"><b>辅助</b><p>当此牌将被遮盖时：先抽 3 张牌。</p><p class="en">When this card would be covered: First, draw 3 cards.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#22a7f0">
+      <header><span class="val">2</span><span class="nm">明晰</span><span class="ic">👁</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>展示你的牌库。从中抽 1 张点数为 1 的牌。洗牌。打出 1 张点数为 1 的牌。</p><p class="en">Reveal your deck. Draw 1 card with a value of 1 revealed this way. Shuffle your deck. Play 1 card with a value of 1.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#22a7f0">
+      <header><span class="val">3</span><span class="nm">明晰</span><span class="ic">👁</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>展示你的牌库。从中抽 1 张点数为 5 的牌。洗牌。</p><p class="en">Reveal your deck. Draw 1 card with a value of 5 revealed this way. Shuffle your deck.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#22a7f0">
+      <header><span class="val">4</span><span class="nm">明晰</span><span class="ic">👁</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你可以将弃牌堆洗回牌库。</p><p class="en">You may shuffle your trash into your deck.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#22a7f0">
+      <header><span class="val">5</span><span class="nm">明晰</span><span class="ic">👁</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你弃 1 张牌。</p><p class="en">You discard 1 card.</p></div>
+      
+      
+    </article></div>
+  </section><section id="Corruption" class="proto-sec">
+    <div class="sec-head" style="--c:#7ea832">
+      <span class="ic">🦠</span>
+      <div><h2>腐化 <small>Corruption</small></h2><p class="tag-line">「一颗烂苹果坏一筐。」 <span class="en">One bad apple spoils the bunch.</span></p></div>
+    </div>
+    <div class="grid">
+    <article class="cx-card" style="--c:#7ea832">
+      <header><span class="val">0</span><span class="nm">腐化</span><span class="ic">🦠</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>起始：翻面本叠中除此牌外的 1 张正面朝上的牌（遮盖或未遮盖）。</p><p class="en">Start: Flip 1 face-up covered or uncovered card in this stack other than this card.</p></div>
+      
+      <div class="box bot"><b>辅助</b><p>你可以将此牌打到任意一方的任意链路中。</p><p class="en">You may play this card in any line on either player’s side.</p></div>
+      <div class="tag"> 可打任意链路 可打任意一方</div>
+    </article>
+    <article class="cx-card" style="--c:#7ea832">
+      <header><span class="val">1</span><span class="nm">腐化</span><span class="ic">🦠</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>归还 1 张牌。</p><p class="en">Return 1 card.</p></div>
+      <div class="box bot"><b>辅助</b><p>当有牌将被归还到对手手牌时：改为将其面朝下置于对手牌库顶。</p><p class="en">When a card would be returned to your opponent’s hand: Put that card on top of their deck face-down instead.</p></div>
+      <div class="tag">持续效果</div>
+    </article>
+    <article class="cx-card" style="--c:#7ea832">
+      <header><span class="val">2</span><span class="nm">腐化</span><span class="ic">🦠</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>在你弃牌后：对手弃 1 张牌。</p><p class="en">After you discard cards: Your opponent discards 1 card.</p></div>
+      <div class="box mid"><b>打出 / 翻开</b><p>抽 1 张牌。弃 1 张牌。</p><p class="en">Draw 1 card. Discard 1 card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#7ea832">
+      <header><span class="val">3</span><span class="nm">腐化</span><span class="ic">🦠</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你可以翻面 1 张正面朝上的被遮盖的牌。</p><p class="en">You may flip 1 face-up covered card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#7ea832">
+      <header><span class="val">5</span><span class="nm">腐化</span><span class="ic">🦠</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你弃 1 张牌。</p><p class="en">You discard 1 card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#7ea832">
+      <header><span class="val">6</span><span class="nm">腐化</span><span class="ic">🦠</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>结束：弃 1 张牌，或删除此牌。</p><p class="en">End: Either discard 1 card or delete this card.</p></div>
+      
+      
+      
+    </article></div>
+  </section><section id="Courage" class="proto-sec">
+    <div class="sec-head" style="--c:#f08c1e">
+      <span class="ic">🛡</span>
+      <div><h2>勇气 <small>Courage</small></h2><p class="tag-line">「逆境中的一团烈焰。」 <span class="en">A blaze in the face of adversity.</span></p></div>
+    </div>
+    <div class="grid">
+    <article class="cx-card" style="--c:#f08c1e">
+      <header><span class="val">0</span><span class="nm">勇气</span><span class="ic">🛡</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>起始：若你手牌为空，抽 1 张牌。</p><p class="en">Start: If you have no cards in hand, draw 1 card.</p></div>
+      <div class="box mid"><b>打出 / 翻开</b><p>抽 1 张牌。</p><p class="en">Draw 1 card.</p></div>
+      <div class="box bot"><b>辅助</b><p>结束：你可弃 1 张牌。若如此做，对手弃 1 张牌。</p><p class="en">End: You may discard 1 card. If you do, your opponent discards 1 card.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#f08c1e">
+      <header><span class="val">1</span><span class="nm">勇气</span><span class="ic">🛡</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>删除对手 1 张位于「对手点数高于你」的链路中的牌。</p><p class="en">Delete 1 of your opponent’s cards in a line where they have a higher total value than you do.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#f08c1e">
+      <header><span class="val">2</span><span class="nm">勇气</span><span class="ic">🛡</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>抽 1 张牌。</p><p class="en">Draw 1 card.</p></div>
+      <div class="box bot"><b>辅助</b><p>结束：若此链路对手点数高于你，抽 1 张牌。</p><p class="en">End: If your opponent has a higher total value than you do in this line, draw 1 card.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#f08c1e">
+      <header><span class="val">3</span><span class="nm">勇气</span><span class="ic">🛡</span></header>
+      
+      
+      <div class="box bot"><b>辅助</b><p>结束：你可以将此牌移动到对手总点数最高的链路。</p><p class="en">End: You may shift this card to the line where your opponent has their highest total value.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#f08c1e">
+      <header><span class="val">5</span><span class="nm">勇气</span><span class="ic">🛡</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你弃 1 张牌。</p><p class="en">You discard 1 card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#f08c1e">
+      <header><span class="val">6</span><span class="nm">勇气</span><span class="ic">🛡</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>结束：若此链路对手点数高于你，翻面此牌。</p><p class="en">End: If your opponent has a higher value in this line than you do, flip this card.</p></div>
+      
+      
+      
+    </article></div>
+  </section><section id="Fear" class="proto-sec">
+    <div class="sec-head" style="--c:#5b6b7c">
+      <span class="ic">🕷</span>
+      <div><h2>恐惧 <small>Fear</small></h2><p class="tag-line">「快逃。」 <span class="en">Run away.</span></p></div>
+    </div>
+    <div class="grid">
+    <article class="cx-card" style="--c:#5b6b7c">
+      <header><span class="val">0</span><span class="nm">恐惧</span><span class="ic">🕷</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>在你的回合中，对手的牌没有中间指令。</p><p class="en">During your turn, your opponent’s cards do not have middle commands.</p></div>
+      <div class="box mid"><b>打出 / 翻开</b><p>移动或翻面 1 张牌。</p><p class="en">Shift or flip 1 card.</p></div>
+      
+      <div class="tag">持续效果</div>
+    </article>
+    <article class="cx-card" style="--c:#5b6b7c">
+      <header><span class="val">1</span><span class="nm">恐惧</span><span class="ic">🕷</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>抽 2 张牌。对手弃掉其手牌，然后抽「弃掉张数 -1」张牌。</p><p class="en">Draw 2 cards. Your opponent discards their hand and draws the amount of cards discarded minus 1.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#5b6b7c">
+      <header><span class="val">2</span><span class="nm">恐惧</span><span class="ic">🕷</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>归还对手 1 张牌。</p><p class="en">Return 1 of your opponent’s cards.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#5b6b7c">
+      <header><span class="val">3</span><span class="nm">恐惧</span><span class="ic">🕷</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>移动此链路中对手 1 张被遮盖或未遮盖的牌。</p><p class="en">Shift 1 of your opponent’s covered or uncovered cards in this line.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#5b6b7c">
+      <header><span class="val">4</span><span class="nm">恐惧</span><span class="ic">🕷</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>对手随机弃 1 张牌。</p><p class="en">Your opponent discards 1 random card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#5b6b7c">
+      <header><span class="val">5</span><span class="nm">恐惧</span><span class="ic">🕷</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你弃 1 张牌。</p><p class="en">You discard 1 card.</p></div>
+      
+      
+    </article></div>
+  </section><section id="Ice" class="proto-sec">
+    <div class="sec-head" style="--c:#4fb9cc">
+      <span class="ic">❄</span>
+      <div><h2>坚冰 <small>Ice</small></h2><p class="tag-line">「冰冷、坚固、滑不留手。」 <span class="en">Cold, strong, and slick.</span></p></div>
+    </div>
+    <div class="grid">
+    <article class="cx-card" style="--c:#4fb9cc">
+      <header><span class="val">1</span><span class="nm">坚冰</span><span class="ic">❄</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你可以移动此牌。</p><p class="en">You may shift this card.</p></div>
+      <div class="box bot"><b>辅助</b><p>当对手在此链路打出牌后：对手弃 1 张牌。</p><p class="en">After your opponent plays a card in this line: Your opponent discards 1 card.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#4fb9cc">
+      <header><span class="val">2</span><span class="nm">坚冰</span><span class="ic">❄</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>移动 1 张其他牌。</p><p class="en">Shift 1 other card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#4fb9cc">
+      <header><span class="val">3</span><span class="nm">坚冰</span><span class="ic">❄</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>结束：若此牌被遮盖，你可以移动它。</p><p class="en">End: If this card is covered, you may shift it.</p></div>
+      
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#4fb9cc">
+      <header><span class="val">4</span><span class="nm">坚冰</span><span class="ic">❄</span></header>
+      
+      
+      <div class="box bot"><b>辅助</b><p>此牌不能被翻面。</p><p class="en">This card cannot be flipped.</p></div>
+      <div class="tag"> 不可翻面</div>
+    </article>
+    <article class="cx-card" style="--c:#4fb9cc">
+      <header><span class="val">5</span><span class="nm">坚冰</span><span class="ic">❄</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你弃 1 张牌。</p><p class="en">You discard 1 card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#4fb9cc">
+      <header><span class="val">6</span><span class="nm">坚冰</span><span class="ic">❄</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>若你手中有牌，你不能抽牌。</p><p class="en">If you have any cards in your hand, you cannot draw cards.</p></div>
+      
+      
+      <div class="tag">持续效果</div>
+    </article></div>
+  </section><section id="Luck" class="proto-sec">
+    <div class="sec-head" style="--c:#d9a300">
+      <span class="ic">🎲</span>
+      <div><h2>幸运 <small>Luck</small></h2><p class="tag-line">「掷骰子吧。」 <span class="en">Roll the dice.</span></p></div>
+    </div>
+    <div class="grid">
+    <article class="cx-card" style="--c:#d9a300">
+      <header><span class="val">0</span><span class="nm">幸运</span><span class="ic">🎲</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>说出一个数字。抽 3 张牌。展示其中 1 张点数为你所说数字的牌。你可以打出它。</p><p class="en">State a number. Draw 3 cards. Reveal 1 card drawn with the face-up value of your stated number. You may play it.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#d9a300">
+      <header><span class="val">1</span><span class="nm">幸运</span><span class="ic">🎲</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>将你牌库顶的牌面朝下打出。翻面该牌，忽略其中间指令。</p><p class="en">Play the top card of your deck face-down. Flip that card, ignoring its middle commands.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#d9a300">
+      <header><span class="val">2</span><span class="nm">幸运</span><span class="ic">🎲</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>弃掉你牌库顶的牌。抽等于该牌点数的牌。</p><p class="en">Discard the top card of your deck. Draw cards equal to the value of the discarded card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#d9a300">
+      <header><span class="val">3</span><span class="nm">幸运</span><span class="ic">🎲</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>说出一个协议。弃掉对手牌库顶的牌。若该牌与你所说的协议相同，删除 1 张牌。</p><p class="en">State a protocol. Discard the top card of your opponent’s deck. If the discarded card matches the stated protocol, delete 1 card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#d9a300">
+      <header><span class="val">4</span><span class="nm">幸运</span><span class="ic">🎲</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>弃掉你牌库顶的牌。删除 1 张与弃掉牌点数相同的被遮盖或未遮盖的牌。</p><p class="en">Discard the top card of your deck. Delete 1 covered or uncovered card that shares a value with the discarded card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#d9a300">
+      <header><span class="val">5</span><span class="nm">幸运</span><span class="ic">🎲</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你弃 1 张牌。</p><p class="en">You discard 1 card.</p></div>
+      
+      
+    </article></div>
+  </section><section id="Mirror" class="proto-sec">
+    <div class="sec-head" style="--c:#8792a8">
+      <span class="ic">🪞</span>
+      <div><h2>镜像 <small>Mirror</small></h2><p class="tag-line">「真相的倒影。」 <span class="en">A reflection of the truth.</span></p></div>
+    </div>
+    <div class="grid">
+    <article class="cx-card" style="--c:#8792a8">
+      <header><span class="val">0</span><span class="nm">镜像</span><span class="ic">🪞</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>此链路你的总点数，每有对手在此链路的 1 张牌 +1。</p><p class="en">Your total value in this line is increased by 1 for each of your opponent’s cards in this line.</p></div>
+      
+      
+      <div class="tag">持续效果</div>
+    </article>
+    <article class="cx-card" style="--c:#8792a8">
+      <header><span class="val">1</span><span class="nm">镜像</span><span class="ic">🪞</span></header>
+      
+      
+      <div class="box bot"><b>辅助</b><p>结束：你可以结算对手 1 张牌的中间指令，如同它在此牌上。</p><p class="en">End: You may resolve the middle command of 1 of your opponent’s cards as if it were on this card.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#8792a8">
+      <header><span class="val">2</span><span class="nm">镜像</span><span class="ic">🪞</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>将你一个堆叠中的所有牌与你的另一个堆叠交换。</p><p class="en">Swap all of your cards in one of your stacks with another one of your stacks.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#8792a8">
+      <header><span class="val">3</span><span class="nm">镜像</span><span class="ic">🪞</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>翻面你的 1 张牌。再翻面同一链路中对手的 1 张牌。</p><p class="en">Flip 1 of your cards. Flip 1 of your opponent’s cards in the same line.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#8792a8">
+      <header><span class="val">4</span><span class="nm">镜像</span><span class="ic">🪞</span></header>
+      
+      
+      <div class="box bot"><b>辅助</b><p>当对手抽牌后：抽 1 张牌。</p><p class="en">After your opponent draws cards: Draw 1 card.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#8792a8">
+      <header><span class="val">5</span><span class="nm">镜像</span><span class="ic">🪞</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你弃 1 张牌。</p><p class="en">You discard 1 card.</p></div>
+      
+      
+    </article></div>
+  </section><section id="Peace" class="proto-sec">
+    <div class="sec-head" style="--c:#4f9e6a">
+      <span class="ic">🕊</span>
+      <div><h2>和平 <small>Peace</small></h2><p class="tag-line">「能安宁一刻便是一刻。」 <span class="en">Respite and solace as long as we can.</span></p></div>
+    </div>
+    <div class="grid">
+    <article class="cx-card" style="--c:#4f9e6a">
+      <header><span class="val">1</span><span class="nm">和平</span><span class="ic">🕊</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>双方弃掉各自的手牌。</p><p class="en">Both players discard their hand.</p></div>
+      <div class="box bot"><b>辅助</b><p>结束：若你手牌为空，抽 1 张牌。</p><p class="en">End: If your hand is empty, draw 1 card.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#4f9e6a">
+      <header><span class="val">2</span><span class="nm">和平</span><span class="ic">🕊</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>抽 1 张牌。面朝下打出 1 张牌。</p><p class="en">Draw 1 card. Play 1 card face-down.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#4f9e6a">
+      <header><span class="val">3</span><span class="nm">和平</span><span class="ic">🕊</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你可以弃 1 张牌。翻面 1 张点数大于你手牌数的牌。</p><p class="en">You may discard 1 card. Flip 1 card that has a value greater than the number of cards in your hand.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#4f9e6a">
+      <header><span class="val">4</span><span class="nm">和平</span><span class="ic">🕊</span></header>
+      
+      
+      <div class="box bot"><b>辅助</b><p>在对手回合中你弃牌后：抽 1 张牌。</p><p class="en">After you discard cards during your opponent’s turn: Draw 1 card.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#4f9e6a">
+      <header><span class="val">5</span><span class="nm">和平</span><span class="ic">🕊</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你弃 1 张牌。</p><p class="en">You discard 1 card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#4f9e6a">
+      <header><span class="val">6</span><span class="nm">和平</span><span class="ic">🕊</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>若你手牌多于 1 张，翻面此牌。</p><p class="en">If you have more than 1 card in your hand, flip this card.</p></div>
+      
+      
+    </article></div>
+  </section><section id="Smoke" class="proto-sec">
+    <div class="sec-head" style="--c:#6b7280">
+      <span class="ic">💨</span>
+      <div><h2>烟雾 <small>Smoke</small></h2><p class="tag-line">「一层遮蔽视线的幕布。」 <span class="en">A blanket of obfuscation.</span></p></div>
+    </div>
+    <div class="grid">
+    <article class="cx-card" style="--c:#6b7280">
+      <header><span class="val">0</span><span class="nm">烟雾</span><span class="ic">💨</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>在每条有面朝下牌的链路中，将你牌库顶的牌面朝下打出。</p><p class="en">Play the top card of your deck face-down in each line with a face-down card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#6b7280">
+      <header><span class="val">1</span><span class="nm">烟雾</span><span class="ic">💨</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>翻面你的 1 张牌。你可以移动该牌。</p><p class="en">Flip 1 of your cards. You may shift that card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#6b7280">
+      <header><span class="val">2</span><span class="nm">烟雾</span><span class="ic">💨</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>此链路你的总点数，每有 1 张面朝下的牌 +1。</p><p class="en">Your total value in this line is increased by 1 for each face-down card in this line.</p></div>
+      
+      
+      <div class="tag">持续效果</div>
+    </article>
+    <article class="cx-card" style="--c:#6b7280">
+      <header><span class="val">3</span><span class="nm">烟雾</span><span class="ic">💨</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>在有面朝下牌的链路中面朝下打出 1 张牌。</p><p class="en">Play 1 card face-down in a line with a face-down card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#6b7280">
+      <header><span class="val">4</span><span class="nm">烟雾</span><span class="ic">💨</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>移动 1 张被遮盖的面朝下的牌。</p><p class="en">Shift 1 covered face-down card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#6b7280">
+      <header><span class="val">5</span><span class="nm">烟雾</span><span class="ic">💨</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你弃 1 张牌。</p><p class="en">You discard 1 card.</p></div>
+      
+      
+    </article></div>
+  </section><section id="Time" class="proto-sec">
+    <div class="sec-head" style="--c:#d94f8a">
+      <span class="ic">⏳</span>
+      <div><h2>时间 <small>Time</small></h2><p class="tag-line">「从未来回到过去。」 <span class="en">Forward to the past.</span></p></div>
+    </div>
+    <div class="grid">
+    <article class="cx-card" style="--c:#d94f8a">
+      <header><span class="val">0</span><span class="nm">时间</span><span class="ic">⏳</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>从你的弃牌堆打出 1 张牌。将你的弃牌堆洗回牌库。</p><p class="en">Play 1 card from your trash. Shuffle your trash into your deck.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#d94f8a">
+      <header><span class="val">1</span><span class="nm">时间</span><span class="ic">⏳</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>翻面 1 张被遮盖的牌。弃掉你整个牌库。</p><p class="en">Flip 1 covered card. Discard your entire deck.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#d94f8a">
+      <header><span class="val">2</span><span class="nm">时间</span><span class="ic">⏳</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>在你洗牌后：抽 1 张牌，并可以移动此牌。</p><p class="en">After you shuffle your deck: Draw 1 card and you may shift this card.</p></div>
+      <div class="box mid"><b>打出 / 翻开</b><p>若你的弃牌堆有牌，你可以将其洗回牌库。</p><p class="en">If there are any cards in your trash, you may shuffle your trash into your deck.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#d94f8a">
+      <header><span class="val">3</span><span class="nm">时间</span><span class="ic">⏳</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>从弃牌堆展示 1 张牌。将其面朝下打到另一条链路。</p><p class="en">Reveal 1 card from your trash. Play it face-down in another line.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#d94f8a">
+      <header><span class="val">4</span><span class="nm">时间</span><span class="ic">⏳</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>抽 2 张牌。弃 2 张牌。</p><p class="en">Draw 2 cards. Discard 2 cards.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#d94f8a">
+      <header><span class="val">5</span><span class="nm">时间</span><span class="ic">⏳</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你弃 1 张牌。</p><p class="en">You discard 1 card.</p></div>
+      
+      
+    </article></div>
+  </section><section id="War" class="proto-sec">
+    <div class="sec-head" style="--c:#c9302c">
+      <span class="ic">⚔</span>
+      <div><h2>战争 <small>War</small></h2><p class="tag-line">「战火燎原，但为了什么？」 <span class="en">Raging conflict, but to what end?</span></p></div>
+    </div>
+    <div class="grid">
+    <article class="cx-card" style="--c:#c9302c">
+      <header><span class="val">0</span><span class="nm">战争</span><span class="ic">⚔</span></header>
+      <div class="box top"><b>持续 / 触发</b><p>在你刷新后：你可以翻面此牌。</p><p class="en">After you refresh: You may flip this card.</p></div>
+      
+      <div class="box bot"><b>辅助</b><p>当对手抽牌后：你可以删除 1 张牌。</p><p class="en">After your opponent draws cards: You may delete 1 card.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#c9302c">
+      <header><span class="val">1</span><span class="nm">战争</span><span class="ic">⚔</span></header>
+      
+      
+      <div class="box bot"><b>辅助</b><p>当对手刷新后：弃任意张牌，然后刷新。</p><p class="en">After your opponent refreshes: Discard any number of cards. Refresh.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#c9302c">
+      <header><span class="val">2</span><span class="nm">战争</span><span class="ic">⚔</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>翻面 1 张牌。</p><p class="en">Flip 1 card.</p></div>
+      <div class="box bot"><b>辅助</b><p>当对手编译后：对手弃掉其手牌。</p><p class="en">After your opponent compiles: Your opponent discards their hand.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#c9302c">
+      <header><span class="val">3</span><span class="nm">战争</span><span class="ic">⚔</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>抽 1 张牌。</p><p class="en">Draw 1 card.</p></div>
+      <div class="box bot"><b>辅助</b><p>当对手弃牌后：你可以面朝下打出 1 张牌。</p><p class="en">After your opponent discards cards: You may play 1 card face-down.</p></div>
+      
+    </article>
+    <article class="cx-card" style="--c:#c9302c">
+      <header><span class="val">4</span><span class="nm">战争</span><span class="ic">⚔</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>对手弃 1 张牌。</p><p class="en">Your opponent discards 1 card.</p></div>
+      
+      
+    </article>
+    <article class="cx-card" style="--c:#c9302c">
+      <header><span class="val">5</span><span class="nm">战争</span><span class="ic">⚔</span></header>
+      
+      <div class="box mid"><b>打出 / 翻开</b><p>你弃 1 张牌。</p><p class="en">You discard 1 card.</p></div>
+      
+      
+    </article></div>
+  </section>
+<footer>数据来源：Compile: Main 2 官方规则书（Synapses Games / 栢龙玩具）、规则书文本整理（rulespal.com/compile-main-2/rulebook）、社区卡牌数据库（phaufe.github.io/compile）。
+中文译文用于本程序，卡牌美术未收录，卡面由程序绘制。</footer>
+<script>
+(function () {
+  var room = new URLSearchParams(location.search).get('room');
+  var a = document.getElementById('backBtn');
+  if (room) { a.href = '/?room=' + encodeURIComponent(room); a.textContent = '← 返回对局'; }
+  else { a.textContent = '← 返回首页'; }
+})();
+</script>
+</body></html>

@@ -1,0 +1,16 @@
+{
+  "name": "compile-main2-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "译世界2 / Compile: Main 2 双人线上对局（零依赖 Node 服务）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node sim.js 50",
+    "cards": "node gen-cards.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

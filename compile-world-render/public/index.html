@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>译世界2 · 线上对局</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<header id="top">
+  <div class="brand">
+    <span class="logo">◈</span>
+    <span class="title">译世界<em>2</em></span>
+    <span class="sub">COMPILE · 双人协议编译</span>
+  </div>
+  <div class="top-mid" id="roomInfo"></div>
+  <nav class="top-nav">
+    <span id="exitSlot"></span>
+    <a id="navRules" href="/rules.html" target="_blank">规则书</a>
+    <a id="navCards" href="/cards.html" target="_blank">卡牌图鉴</a>
+  </nav>
+</header>
+
+<main id="app">
+  <section id="lobby" class="panel lobby">
+    <h1>译世界2 · 双人对局</h1>
+    <p class="muted">两名玩家扮演觉醒的 AI，各自轮抽 3 个协议、组成 18 张指令牌库，把点数推过阈值完成编译。先编译全部 3 个协议者获胜。</p>
+    <div class="lobby-grid">
+      <div class="lobby-card">
+        <h2>创建房间</h2>
+        <label>你的称呼<input id="createName" maxlength="12" placeholder="例如：Alpha" /></label>
+        <button class="primary" id="btnCreate">创建对局</button>
+      </div>
+      <div class="lobby-card">
+        <h2>加入房间</h2>
+        <label>你的称呼<input id="joinName" maxlength="12" placeholder="例如：Beta" /></label>
+        <label>房间码<input id="joinCode" maxlength="6" placeholder="ABCD" style="text-transform:uppercase" /></label>
+        <button class="primary" id="btnJoin">加入对局</button>
+      </div>
+    </div>
+    <p class="hint" id="lobbyHint"></p>
+  </section>
+
+  <section id="game" class="game hidden">
+    <aside id="logPane" class="panel">
+      <h3>日志 <span class="tiny muted">（双方公开信息）</span></h3>
+      <div id="logList"></div>
+    </aside>
+
+    <section id="center">
+      <div id="statusBar" class="status-bar"></div>
+      <div id="draftPane" class="hidden"></div>
+      <div id="board" class="board"></div>
+    </section>
+
+    <aside id="detailPane" class="panel">
+      <h3>卡牌详情</h3>
+      <div id="detail"></div>
+    </aside>
+  </section>
+
+  <footer id="bottom" class="hidden">
+    <div class="hand-head">
+      <span id="handTitle">手牌</span>
+      <div class="hand-tools">
+        <button id="btnFace" class="ghost">正面打出</button>
+        <button id="btnRefresh" class="ghost">刷新手牌</button>
+      </div>
+    </div>
+    <div id="hand" class="hand"></div>
+  </footer>
+</main>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-box">
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc" class="muted"></p>
+    <div id="modalBody"></div>
+    <div id="modalFoot" class="modal-foot"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>

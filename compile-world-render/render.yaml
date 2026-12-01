@@ -1,0 +1,15 @@
+# Render Blueprint：https://render.com/docs/blueprint-spec
+# 用法：把仓库推到 GitHub → Render 新建 Blueprint → 选择本仓库
+services:
+  - type: web
+    name: compile-main2
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: echo "no build step"
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22

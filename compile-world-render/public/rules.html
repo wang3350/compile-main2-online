@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>译世界2 · 规则书</title>
+<style>
+:root{--bg:#070b14;--txt:#e8f1ff;--muted:#8fa3bd;--line:rgba(120,200,255,.16);--cyan:#4fe3ff;--gold:#ffc857}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 800px at 15% -10%,#12233d,#070b14 60%,#04060b);color:var(--txt);
+ font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;padding:28px 30px 70px;line-height:1.75}
+.wrap{max-width:920px;margin:0 auto}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:1px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:22px}
+h2{font-size:18px;margin:34px 0 10px;color:var(--cyan);border-left:3px solid var(--cyan);padding-left:10px}
+h3{font-size:14px;margin:18px 0 6px;color:#cfe6ff}
+p,li{font-size:14px}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+.box{background:rgba(12,22,38,.85);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0}
+.k{color:var(--gold);font-weight:700}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12px}
+code{color:var(--cyan);font-family:ui-monospace,Consolas,monospace}
+.proto{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.proto a{font-size:12px;padding:4px 10px;border-radius:20px;border:1px solid var(--line);color:var(--txt);text-decoration:none}
+.proto a:hover{border-color:var(--c);box-shadow:0 0 0 1px var(--c)}
+.note{font-size:12px;color:var(--muted)}
+a{color:var(--cyan)}
+.back-link{display:inline-block;margin-bottom:12px;font-size:13px;color:var(--cyan);text-decoration:none;
+ border:1px solid var(--line);padding:6px 12px;border-radius:8px;background:rgba(12,22,38,.8)}
+.back-link:hover{border-color:var(--cyan)}
+footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a id="backBtn" class="back-link" href="/">← 返回对局</a>
+<h1>译世界2 · 规则书</h1>
+<div class="sub">COMPILE: MAIN 2 — 2 人 · 约 20–30 分钟 · 12 岁+ · 设计 Allen Panakal / Michael Yang · 出版 Synapses Games / 栢龙玩具</div>
+
+<p>你和对手是两名彼此竞争的觉醒 AI。你们各自选择 3 个「协议」进行编译，把「指令牌」打进协议对应的指令行，让这条链路（line）的点数冲过阈值。先把 <span class="k">3 个协议全部编译完成</span>的人，就是重写了现实的那一个。</p>
+
+<h2>一、组件</h2>
+<ul>
+  <li><b>12 个协议</b>（Chaos 混沌、Clarity 明晰、Corruption 腐化、Courage 勇气、Fear 恐惧、Ice 坚冰、Luck 幸运、Mirror 镜像、Peace 和平、Smoke 烟雾、Time 时间、War 战争）。</li>
+  <li>每个协议配 <b>6 张指令牌</b>（合计 72 张）。牌上的大数字是本牌 <b>点数</b>（value / 阈值）。</li>
+  <li>1 个<b>控制权标记</b>（先中立）。首次游戏可以不用它，忽略带 🎛 的规则。</li>
+</ul>
+
+<h2>二、开局：轮抽与建库</h2>
+<ol>
+  <li>把 12 张协议牌摊开作为轮抽池。<b>最年轻的玩家先选</b>，选 1 个放在自己面前。</li>
+  <li>对手选 <b>2 个</b>；先手再选 <b>2 个</b>；对手最后选 <b>1 个</b>。两人各得 3 个协议，选剩的放回盒子。</li>
+  <li>各人按「选取顺序从左到右」摆放自己的 3 张协议牌，<b>“加载中…”面朝上</b>。两人同位置的协议两两相对，形成 <b>3 条链路</b>。</li>
+  <li>每人取自己 3 个协议对应的 18 张指令牌，洗混成牌库，放在场边，并留出弃牌堆位置。</li>
+  <li>各抽 <b>5 张</b>起始手牌。先轮抽的玩家先行动。</li>
+</ol>
+
+<h2>三、回合流程</h2>
+<table>
+  <tr><th>步骤</th><th>内容</th></tr>
+  <tr><td>1. 起始</td><td>结算你场上所有正面朝上卡牌的 <b>“起始/Start”</b> 效果。</td></tr>
+  <tr><td>2. 检查控制权 🎛</td><td>若你在至少 <b>2 条链路</b>上的总点数都高于对手，你获得控制权标记；若你已持有但不再满足，则交回中立。</td></tr>
+  <tr><td>3. 检查编译</td><td>若某条链路你的点数 <b>≥10 且高于对手</b>，你 <b>必须</b> 编译（每回合最多编译 1 条）。编译就是你这回合的唯一行动。</td></tr>
+  <tr><td>4. 行动</td><td>二选一：<b>打出 1 张牌</b>，或 <b>刷新手牌</b>（补到 5 张）。手牌已满时不能刷新；没有牌可打时必须刷新。</td></tr>
+  <tr><td>5. 清理缓存</td><td>若手牌超过 5 张，弃到只剩 5 张。</td></tr>
+  <tr><td>6. 结束</td><td>结算你场上所有正面朝上卡牌的 <b>“结束/End”</b> 效果，然后轮到对手。</td></tr>
+</table>
+
+<h2>四、行动细则</h2>
+<h3>打出牌</h3>
+<ul>
+  <li><b>正面打出</b>：必须打进与自己该协议对应的链路，并立刻结算牌中间框的<b>即时指令</b>；上方（持续）与下方（辅助）文本只有正面朝上时才有效。</li>
+  <li><b>面朝下打出</b>：可以打进任意一条链路，此时它没有协议、没有指令、<b>点数按 2 计</b>。</li>
+  <li>打到已有牌的堆叠上会 <b>遮盖</b> 下面的牌。被遮盖的牌仍在场、仍计点数，但其下方的辅助文本失效；正面牌的「上方文本」永不被遮盖。</li>
+  <li>每条链路只有<b>最上面（未被遮盖）</b>的那张牌可以被操作，除非卡牌文本特别说明「被遮盖的牌」或「所有牌」。</li>
+</ul>
+<h3>刷新</h3>
+<ul>
+  <li>从牌库顶抽牌直到手牌 5 张。牌库不够时，先抽完，再把弃牌堆洗回牌库继续抽。</li>
+  <li>手牌 ≥5 张时不能刷新。</li>
+</ul>
+<h3>点数与数值</h3>
+<ul>
+  <li>一条链路的总点数 = 该侧所有牌的点数之和（面朝下的牌按 2 计），再加上持续效果带来的修正。</li>
+  <li>排序判定使用「总点数」；平局时谁都不算更高。</li>
+</ul>
+
+<h2>五、编译</h2>
+<div class="box">
+  <p><b>条件</b>：该链路你的总点数 ≥10，且严格高于对手。</p>
+  <p><b>流程</b>：把这条链路中 <b>双方所有牌</b> 都删除（放入各自弃牌堆），然后把你这条链路的协议牌翻到 <b>“已编译”</b> 面。</p>
+  <p><b>重复编译</b>：如果该协议已经编译过，再次满足条件时仍然删除双方该链路的牌，但不翻牌，改为 <b>抽对手牌库顶 1 张牌并据为己有</b>。</p>
+  <p><b>胜负</b>：先把自己 3 个协议全部翻到已编译面者获胜。</p>
+</div>
+
+<h2>六、控制权标记 🎛</h2>
+<ul>
+  <li>回合开始检查时，只要你在 ≥2 条链路上的点数更高，就取得标记。</li>
+  <li>持有标记的玩家在<b>编译或刷新</b>时，标记交回中立，随后可以<b>重排任意一方</b>的协议顺序（只动协议牌本身，链路里的牌不跟着走，且必须真的改变顺序）。</li>
+</ul>
+
+<h2>七、关键术语</h2>
+<table>
+  <tr><th>术语</th><th>含义</th></tr>
+  <tr><td>链路 Line</td><td>双方各一个协议相对形成的纵向区域，共 3 条。</td></tr>
+  <tr><td>堆叠 Stack</td><td>某侧某条链路上的所有牌。</td></tr>
+  <tr><td>遮盖 Covered</td><td>上面压着别的牌。只有最上面一张是「未遮盖」。</td></tr>
+  <tr><td>删除 Delete</td><td>从场上移入弃牌堆（不是弃手牌）。</td></tr>
+  <tr><td>弃牌 Discard</td><td>从手牌移入弃牌堆。</td></tr>
+  <tr><td>归还 Return</td><td>从场上移回其拥有者手牌。</td></tr>
+  <tr><td>移动 Shift</td><td>移到<b>同一侧</b>的另一条链路。</td></tr>
+  <tr><td>翻面 Flip</td><td>正面↔背面翻转（翻到正面时结算其中间指令）。</td></tr>
+  <tr><td>重排 Rearrange</td><td>只改变协议牌的位置，链路中的牌不动。</td></tr>
+  <tr><td>交换 Swap</td><td>把两个堆叠里的整叠牌互换。</td></tr>
+  <tr><td>展示 Reveal</td><td>公开信息后恢复原状。</td></tr>
+  <tr><td>清理缓存</td><td>把手牌弃到 5 张。</td></tr>
+</table>
+
+<h2>八、12 个协议</h2>
+<div class="proto">
+  <a href="/cards.html#Chaos" style="--c:#8b5cf6">🌀 混沌：不可预测，小心。</a>
+  <a href="/cards.html#Clarity" style="--c:#22a7f0">👁 明晰：我看得清自己的路。</a>
+  <a href="/cards.html#Corruption" style="--c:#7ea832">🦠 腐化：一颗烂苹果坏一筐。</a>
+  <a href="/cards.html#Courage" style="--c:#f08c1e">🛡 勇气：逆境中的一团烈焰。</a>
+  <a href="/cards.html#Fear" style="--c:#5b6b7c">🕷 恐惧：快逃。</a>
+  <a href="/cards.html#Ice" style="--c:#4fb9cc">❄ 坚冰：冰冷、坚固、滑不留手。</a>
+  <a href="/cards.html#Luck" style="--c:#d9a300">🎲 幸运：掷骰子吧。</a>
+  <a href="/cards.html#Mirror" style="--c:#8792a8">🪞 镜像：真相的倒影。</a>
+  <a href="/cards.html#Peace" style="--c:#4f9e6a">🕊 和平：能安宁一刻便是一刻。</a>
+  <a href="/cards.html#Smoke" style="--c:#6b7280">💨 烟雾：一层遮蔽视线的幕布。</a>
+  <a href="/cards.html#Time" style="--c:#d94f8a">⏳ 时间：从未来回到过去。</a>
+  <a href="/cards.html#War" style="--c:#c9302c">⚔ 战争：战火燎原，但为了什么？</a>
+</div>
+<p class="note">每个协议 6 张指令牌，点数分布不同；完整牌面文本见 <a href="/cards.html">卡牌图鉴</a>。</p>
+
+<h2>九、线上版说明（本程序）</h2>
+<ul>
+  <li><b>自动结算</b>：抽牌、弃牌、移动、翻面、删除、归还、刷新、清理缓存、编译判定、控制权、胜负都由程序处理；需要选择目标时，会向对应玩家弹出选择框。</li>
+  <li><b>顺序</b>：程序按「起始 → 控制权 → 编译 → 行动 → 清理缓存 → 结束」推进，并在每次行动后自动检查触发效果。</li>
+  <li><b>被揭示</b>：牌被删除或移走后，下面的牌若为正面朝上，其中间指令会自动结算（若对手有「恐惧 0」则被压制）。</li>
+  <li><b>轻微裁决</b>：文本存在歧义时，程序采用常见裁决并在日志中说明。例如「腐化 1」会把本该归还到对手手牌的牌改放到对手牌库顶；「镜像 1」复制对手中间指令时以自身所在链路为「此链路」。</li>
+  <li><b>平局判定的房规</b>：实体规则没有平局。线上版为避免死局加入两条：双方手牌/牌库/弃牌堆都为空且无人可编译时<b>立即判和</b>；连续 120 回合仍未分出胜负也判和。</li>
+  <li><b>开局需要双方同意</b>：大厅里双方各自点「准备开始」，两人都准备后才自动进入轮抽；单方无法开始。</li>
+  <li><b>结束对局需要双方同意</b>：对局中右上角「退出对局」会发起结束申请，对手点「同意」后本局终止，两人一起回到大厅；点「继续」则取消申请。</li>
+  <li><b>返回</b>：规则书 / 卡牌图鉴在右上角新标签页打开，左上角「← 返回对局」可带着房间号回到牌桌。</li>
+  <li>你可以随时在日志里查看双方公开信息；对手手牌与牌库内容不会显示，除非被「展示」。</li>
+</ul>
+
+<footer>
+规则依据：官方规则书 <a href="https://www.rulespal.com/compile-main-2/rulebook" target="_blank" rel="noopener">Compile: Main 2 Rulebook</a>、
+<a href="https://www.jeuxsynapsesgames.com/products/compile-main-2" target="_blank" rel="noopener">Synapses Games 产品页</a>、
+中文资料 <a href="https://www.gstonegames.com/game/info-47317.html" target="_blank" rel="noopener">集石《译世界2》</a>。
+卡牌数据参考社区数据库 <a href="https://phaufe.github.io/compile/" target="_blank" rel="noopener">Compile Card Database</a>（180 张，含一代与扩展）。
+本页面为个人学习/对局工具，卡牌美术版权归出版方所有。
+</footer>
+</div>
+<script>
+(function () {
+  var room = new URLSearchParams(location.search).get('room');
+  var a = document.getElementById('backBtn');
+  if (room) {
+    a.href = '/?room=' + encodeURIComponent(room);
+    a.textContent = '← 返回对局';
+    document.querySelectorAll('a[href^="/cards.html"]').forEach(function (link) {
+      link.href = '/cards.html?room=' + encodeURIComponent(room) + (link.hash || '');
+    });
+  } else { a.textContent = '← 返回首页'; }
+})();
+</script>
+</body>
+</html>
